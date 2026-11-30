@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Advisor"
+  short_description: "Compare installed skills for a project or task"
+  default_prompt: "Use $skill-advisor to recommend installed skills for my task and explain what each one can help with."
