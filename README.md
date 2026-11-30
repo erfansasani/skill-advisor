@@ -1,6 +1,6 @@
 # Skill Advisor
 
-An interactive Codex skill that helps you choose from the skills available to a project or task. It asks a focused question when the answer could change the recommendation, checks relevant skill instructions, and ranks the shortlist with a reason, a concrete contribution, and any prerequisites.
+An interactive Codex skill that helps you choose from the skills available to a project or task. It asks a focused question when the answer could change the recommendation, checks relevant skill instructions, and ranks the shortlist with a reason, a concrete contribution, and any prerequisites. It can also build a project roadmap and assign skills to its steps on request.
 
 ## Try it in Codex
 
@@ -11,6 +11,14 @@ $skill-advisor Which installed skills should I use for the login screen?
 ```
 
 Skill Advisor may ask whether you want to design the screen, implement an existing design, or debug an existing implementation. Once it knows the goal, it identifies which skill can help with which part of the work. It uses the skill inventory exposed by the current environment and reports material gaps in coverage.
+
+For a multi-step project, ask for a roadmap.
+
+```text
+$skill-advisor Build a roadmap for a dashboard with a design, a React implementation, and UI testing. Map each step to an available skill and show which steps can run in parallel.
+```
+
+The roadmap gives each step a deliverable, dependencies, a skill assignment where one fits, and a completion check. You can request a handoff for a particular step to get its inputs, constraints, and expected output.
 
 You can also ask in Persian.
 
@@ -23,4 +31,4 @@ $skill-advisor برای طراحی صفحهٔ ورود این پروژه از ک
 | Version | Scope |
 | --- | --- |
 | `v0.1.0` | Guided clarification, installed-skill discovery, ranked recommendations, and revised recommendations after follow-up. |
-| Future | On request, break a large project into parts, build a roadmap, and assign suitable skills to individual steps. |
+| `v0.2.0` | On-demand project roadmaps, dependency-aware ordering, skill assignments, and step handoffs. |
