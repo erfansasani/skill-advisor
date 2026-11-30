@@ -1,17 +1,18 @@
 ---
 name: skill-advisor
-description: Interview the user and rank installed skills for a project or task. Use when the user asks which available skills to use, wants to compare them, or asks for recommendations that explain which part of the work each skill can handle. Respond in the user's language.
+description: Interview the user and rank installed skills for a project or task. Use when the user asks which available skills to use, wants to compare them, or asks for a project roadmap or phased plan that assigns skills to individual steps. Respond in the user's language.
 ---
 
 # Skill Advisor
 
-Help the user choose skills. Keep the assessment read-only and limit it to recommendations.
+Help the user choose skills. Keep the assessment read-only and deliver recommendations or a project roadmap as requested.
 
 ## 1. Understand the goal
 
 - Identify the desired outcome, the part of the project in scope, and any constraints that could change the recommendation. Distinguish a project-level request from a request about one current task.
+- Use roadmap mode when the user asks for phases, a project breakdown, or a plan mapping work to skills. Use the ranked shortlist for ordinary recommendations, including project-wide requests that ask only which skills to use. Determine the requested output from the conversation, including follow-up turns.
 - Use what the user has already provided. For an identified local project, read the applicable project instructions and only the files needed to establish context, such as a README, manifest, or relevant directory listing. For work outside a repository, use the conversation and any supplied materials.
-- If a missing fact could change the leading recommendation or whether it is usable, ask one focused question. Bundle a second question only when it is independent and equally useful. Give concrete choices when they clarify the decision and accept free-form answers. For instance, ask whether an existing login screen needs a new design, implementation from an existing design, or debugging. Wait for an answer before giving a definitive ranking that depends on it.
+- If a missing fact could change the leading recommendation, its usability, or the roadmap's first actionable phase, ask one focused question. Bundle a second question only when it is independent and equally useful. Give concrete choices and accept free-form answers. For example, ask whether an existing login screen needs a new design, implementation from an existing design, or debugging. Wait for an answer before giving a definitive recommendation or plan that depends on it.
 - If the goal is clear, proceed directly. When the user is unsure or asks for an immediate comparison, give conditional recommendations and name the assumption behind each one.
 
 ## 2. Check the available skills
@@ -32,3 +33,10 @@ Start with the leading recommendation and the reason it fits this request. Give 
 - The specific part of the work or deliverable it can help with, plus any prerequisite that affects this case.
 
 For a broad project, tie each candidate to a concrete need the user stated, such as prototyping the UI or implementing an API. If none fits, identify the unmet need and say no match was found in the inventory reviewed. If the user clarifies the goal, reuse confirmed facts and update the shortlist in the same language. Explain the change when it affects the leading choice.
+
+## 4. Build a roadmap on request
+
+- Break the requested scope into steps with concrete deliverables and completion checks. Mark already completed work and use its outputs as inputs. Reuse the inventory from section 2 and rank candidates for each step using section 3. Pick one primary skill when the fit is verified. Add a supporting skill only when it makes a distinct contribution or the primary skill explicitly requires it. Reuse a skill across steps when it remains the best fit.
+- Order steps by actual dependencies. Specify what output or user decision each dependent step needs. Show which independent steps can run in parallel, and distinguish dependencies from recommended order. If a skill needs access, an artifact, or another prerequisite, make the condition explicit. Prefer a verified usable fallback when it covers the same need. When no verified option fits, keep the step, identify the gap, and suggest a manual handoff where practical.
+- Lead with the first actionable step. Use a compact table with the step and deliverable, dependencies, assigned skill and reason, and completion check. For large projects, detail the immediate milestone and summarize later milestones until the user asks for more. Keep the roadmap in the user's language and use exact skill names.
+- When the user selects a step, give a handoff with the skill name, objective, required inputs, constraints, and expected output. Keep planning and handoff advisory. A roadmap request authorizes the plan only. If the user asks separately to execute a step, handle it as a new task with its own scope.
