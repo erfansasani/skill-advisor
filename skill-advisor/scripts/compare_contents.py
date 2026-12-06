@@ -22,6 +22,10 @@ def manifest(root):
 
 def compare(installed, baseline, proposed):
     current, previous, target = map(manifest, (installed, baseline, proposed))
+    return compare_manifests(current, previous, target)
+
+
+def compare_manifests(current, previous, target):
     if current != previous:
         return {"status": "local changes", "changed": []}
     changes = sorted(name for name in previous.keys() | target.keys()
