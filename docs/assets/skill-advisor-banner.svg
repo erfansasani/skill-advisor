@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="384" viewBox="0 0 960 384" role="img" aria-labelledby="title desc">
+  <title id="title">Skill Advisor</title>
+  <desc id="desc">Choose and update Codex skills. Discover, review, then approve.</desc>
+  <defs>
+    <linearGradient id="background" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#0a142b"/>
+      <stop offset="1" stop-color="#183c7a"/>
+    </linearGradient>
+    <pattern id="dots" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#87b8ff" opacity=".22"/>
+    </pattern>
+  </defs>
+  <rect width="960" height="384" rx="28" fill="url(#background)"/>
+  <path d="M636 0h296a28 28 0 0 1 28 28v156H636z" fill="url(#dots)"/>
+  <path d="M720 36h46l28 28h110M816 90h38l32 32h18" fill="none" stroke="#6fa7ff" stroke-width="2" opacity=".4"/>
+  <circle cx="904" cy="64" r="4" fill="#91c5ff"/>
+  <circle cx="904" cy="122" r="4" fill="#91c5ff"/>
+  <rect x="52" y="51" width="54" height="54" rx="14" fill="#99c5ff"/>
+  <path d="M68 71l8 7-8 7m13 0h10" fill="none" stroke="#102747" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+  <g font-family="system-ui, sans-serif">
+    <text x="51" y="185" fill="#f5f9ff" font-size="82" font-weight="750">Skill Advisor</text>
+    <text x="54" y="232" fill="#c0d9ff" font-size="34" font-weight="500">Choose and update Codex skills.</text>
+    <g fill="#0d2148" stroke="#5b85c5" stroke-width="2">
+      <rect x="52" y="272" width="250" height="68" rx="16"/>
+      <rect x="355" y="272" width="250" height="68" rx="16"/>
+      <rect x="658" y="272" width="250" height="68" rx="16"/>
+    </g>
+    <g fill="none" stroke="#9ccbff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+      <circle cx="87" cy="302" r="8"/><path d="m93 308 7 7"/>
+      <path d="M385 306l8 7 15-15m-90 8h19m-7-7 7 7-7 7m291-7h19m-7-7 7 7-7 7"/>
+      <circle cx="695" cy="306" r="13"/><path d="m689 306 4 4 8-8"/>
+    </g>
+    <g fill="#f4f8ff" font-size="34" font-weight="650">
+      <text x="116" y="318">Discover</text>
+      <text x="420" y="318">Review</text>
+      <text x="722" y="318">Approve</text>
+    </g>
+  </g>
+</svg>

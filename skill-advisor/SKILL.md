@@ -1,11 +1,15 @@
 ---
 name: skill-advisor
-description: Interview the user and rank installed skills for a project or task. Use when the user asks which available skills to use, wants to compare them, or asks for a project roadmap or phased plan that assigns skills to individual steps. Respond in the user's language.
+description: Interview the user and rank installed skills for a project or task. Use when the user asks which available skills to use, wants to compare them, or asks for a project roadmap or phased plan that assigns skills to individual steps. Also use for manual installed-skill update checks and version-specific update reviews. Respond in the user's language.
 ---
 
 # Skill Advisor
 
 Help the user choose skills. Keep the assessment read-only and deliver recommendations or a project roadmap as requested.
+
+## Review installed updates on request
+
+For a request to check installed skills for updates, use the inventory in section 2, including the advisor itself and separate installation paths. Follow [the update review workflow](references/update-review.md) before ranking or planning. The initial check is read-only. A later decision applies only to the identified installation and immutable target.
 
 ## 1. Understand the goal
 
