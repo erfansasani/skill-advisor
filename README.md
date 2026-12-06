@@ -32,3 +32,9 @@ $skill-advisor برای طراحی صفحهٔ ورود این پروژه از ک
 | --- | --- |
 | `v0.1.0` | Guided clarification, installed-skill discovery, ranked recommendations, and revised recommendations after follow-up. |
 | `v0.2.0` | On-demand project roadmaps, dependency-aware ordering, skill assignments, and step handoffs. |
+
+## Review installed updates
+
+Ask `$skill-advisor Check my installed skills for updates`. The advisor reports recorded origins, installed and suggested stable versions, and changes relevant to each skill. Coverage depends on available installer records and provider access. A missing baseline, a fork, or local edits require manual review. Applying a reviewed target requires separate, target-specific consent and a provider with verified rollback support.
+
+Open [the offline interactive demo](docs/skill-advisor-demo.html) by downloading the HTML file and opening it in a browser. Its inventory and approval outcomes are simulated. For a repeatable browser check, run `python tests/demo_smoke.py` with Playwright and Chromium installed.
