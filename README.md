@@ -1,5 +1,7 @@
 # Skill Advisor
 
+![Skill Advisor banner showing Discover, Review, and Approve](docs/assets/skill-advisor-banner.svg)
+
 An interactive Codex skill that helps you choose from the skills available to a project or task. It asks a focused question when the answer could change the recommendation, checks relevant skill instructions, and ranks the shortlist with a reason, a concrete contribution, and any prerequisites. It can also build a project roadmap and assign skills to its steps on request.
 
 ## Try it in Codex
